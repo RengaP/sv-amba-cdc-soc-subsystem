@@ -1,5 +1,22 @@
+# Verilator & simulation outputs
 obj_dir/
 *.vcd
 *.fst
+*.fst.hier
+*.ghw
 *.log
+*.jou
+*.pb
+*.str
+
+# Yosys & synthesis temporary files
+*.blif
+*.edif
+*.json
+yosys.log
+
+# Editor & macOS files
 .DS_Store
+*.swp
+*.swo
+*~
